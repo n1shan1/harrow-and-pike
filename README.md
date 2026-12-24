@@ -2,6 +2,8 @@
 
 A website for a roofing company that explains the roof before it asks for the job. A homeowner checks the service area, sees what a roof is made of, and requests an inspection in three short steps.
 
+**Live:** https://harrow-and-pike.vercel.app. The form there checks the answers, saves nothing and says so, because the dashboard isn’t online yet.
+
 **Concept project.** The company is invented, the phone number is not real, and every picture was made on a computer. There are no reviews, license numbers or awards. On a client's site, the verified ones would go in those places.
 
 Built with Next.js 16 (App Router), React 19, TypeScript, plain CSS and Zod.
@@ -72,11 +74,11 @@ Measured with Lighthouse on 24 December 2026, on this production build and one c
 | Roof replacement | 100 | 100 | 100 | 100 | 1.4 s |
 | Request an inspection | 100 | 100 | 100 | 100 | 0.8 s |
 
-Nothing moves while the pages load (layout shift 0). An earlier single run of the home page gave 95 and 2.4 s. These are tests, not measurements of real visitors.
+Nothing moves while the pages load (layout shift 0). An earlier single run of the home page gave 95 and 2.4 s. The live site gave 100 in all four categories on the same three pages, with 0.9 to 1.2 s. These are tests, not measurements of real visitors.
 
 ## Put it online
 
-Any host that runs Next.js will do. On Vercel, import the repository and deploy it. Without settings, the form saves nothing and says so. To receive requests, add the four settings above, with a dashboard that is online. Set `SITE_URL` if the site gets its own domain.
+It runs on Vercel at https://harrow-and-pike.vercel.app. Any other host that runs Next.js will do too: import the repository and deploy it. Without settings, the form saves nothing and says so. To receive requests, add the four settings above, with a dashboard that is online. Set `SITE_URL` if the site gets its own domain.
 
 ## Make the pictures again
 
