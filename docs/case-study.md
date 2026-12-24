@@ -4,7 +4,7 @@
 
 I built this for roofing companies whose site says little more than "call us". It explains the roof, answers the first questions, and makes asking for an inspection a matter of three short steps.
 
-Live demo: https://harrow-and-pike.vercel.app | [One-minute video](demo.webm) | Source code: private
+Live demo: https://harrow.nishantdev.online | [One-minute video](demo.webm) | Source code: private
 
 ![The home page. The headline follows the slope of a slate roof with a copper edge](images/desktop-home.png)
 
